@@ -1,0 +1,5 @@
+# Paket inti worker /musik (wajib)
+flask>=3.0
+gunicorn>=22.0
+requests>=2.31
+yt-dlp>=2024.1.1
